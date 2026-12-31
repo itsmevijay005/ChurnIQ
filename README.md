@@ -325,7 +325,7 @@ https://churniq-platform.streamlit.app/
 
 ## 👨‍💻 Author
 
-**Vijay Sai Guna**
+**VIJAY SAI GUNA PAGOTI**
 
 B.Tech – Computer Science and Engineering
 
