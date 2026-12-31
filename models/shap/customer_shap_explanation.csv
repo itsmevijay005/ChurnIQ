@@ -1,0 +1,46 @@
+Feature,Customer Value,SHAP Impact,Impact Direction
+Tenure,-1.277040579808332,0.28868878278820065,Increases churn
+Monthlycharges,-1.327687704863148,0.11736433940051375,Increases churn
+Totalcharges,-0.9947708839118973,-0.09847742334730078,Decreases churn
+Internetservice Dsl,1.0,-0.05829525479652793,Decreases churn
+Internetservice Fiber Optic,0.0,-0.04352373738884416,Decreases churn
+Contract Month-To-Month,1.0,0.039463044034491954,Increases churn
+Paymentmethod Electronic Check,1.0,0.028510343915868576,Increases churn
+Contract Two Year,0.0,0.026177245558762503,Increases churn
+Paperlessbilling No,0.0,0.01916943567298072,Increases churn
+Streamingmovies No,1.0,-0.017994788494739296,Decreases churn
+Multiplelines No,0.0,0.017287185188267783,Increases churn
+Onlinesecurity No,1.0,0.016688077986091798,Increases churn
+Techsupport No,1.0,0.01569294141938868,Increases churn
+Multiplelines No Phone Service,1.0,-0.014925453497288554,Decreases churn
+Phoneservice No,1.0,-0.013408682785735504,Decreases churn
+Streamingmovies Yes,0.0,-0.012701323105922235,Decreases churn
+Phoneservice Yes,0.0,0.011901596579671414,Increases churn
+Streamingtv No,1.0,-0.011605237071777791,Decreases churn
+Dependents Yes,0.0,0.010963062290657095,Increases churn
+Streamingtv Yes,0.0,-0.010274136345319018,Decreases churn
+Streamingmovies No Internet Service,0.0,0.010025906253762495,Increases churn
+Deviceprotection No Internet Service,0.0,0.00998970632082603,Increases churn
+Onlinesecurity No Internet Service,0.0,0.009641623524161858,Increases churn
+Onlinebackup No Internet Service,0.0,0.009597692562870418,Increases churn
+Internetservice No,0.0,0.00928554921335648,Increases churn
+Gender Female,1.0,-0.009259775635480656,Decreases churn
+Techsupport No Internet Service,0.0,0.009174323673217355,Increases churn
+Streamingtv No Internet Service,0.0,0.008396361874533098,Increases churn
+Partner Yes,1.0,-0.007980176215167018,Decreases churn
+Onlinebackup No,1.0,0.007388177413414171,Increases churn
+Paymentmethod Bank Transfer (Automatic),0.0,0.007135314445511803,Increases churn
+Partner No,0.0,0.0069632635211882956,Increases churn
+Multiplelines Yes,0.0,-0.006903192885049031,Decreases churn
+Paymentmethod Credit Card (Automatic),0.0,0.006475146218554395,Increases churn
+Paperlessbilling Yes,1.0,0.006131117642348888,Increases churn
+Techsupport Yes,0.0,0.005788514632963954,Increases churn
+Onlinesecurity Yes,0.0,0.0054924390921091025,Increases churn
+Gender Male,0.0,0.005170189219047211,Increases churn
+Paymentmethod Mailed Check,0.0,0.0032377141421542134,Increases churn
+Seniorcitizen,-0.4381471450281571,-0.003180977145168712,Decreases churn
+Contract One Year,0.0,0.002876124575357686,Increases churn
+Deviceprotection Yes,0.0,-0.0023720837354933855,Decreases churn
+Deviceprotection No,1.0,0.00232548112768412,Increases churn
+Dependents No,1.0,0.0021390979250492438,Increases churn
+Onlinebackup Yes,0.0,0.0011537029204803095,Increases churn

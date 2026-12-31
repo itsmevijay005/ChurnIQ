@@ -1,0 +1,46 @@
+Feature,Mean Absolute SHAP
+Tenure,0.17034066296545486
+Totalcharges,0.06833032083029655
+Monthlycharges,0.06321023013640778
+Contract Month-To-Month,0.05152530017412874
+Internetservice Fiber Optic,0.046276223388103485
+Contract Two Year,0.0388970171870563
+Internetservice Dsl,0.031748710921602565
+Paperlessbilling No,0.020738959453447586
+Streamingmovies Yes,0.017481985041277504
+Paymentmethod Electronic Check,0.016766204939487297
+Onlinesecurity No,0.01646339372484153
+Multiplelines No,0.015138806500695963
+Dependents Yes,0.014706943520269897
+Streamingmovies No,0.014322094803490648
+Techsupport No,0.013837136842978636
+Streamingtv Yes,0.013252152411142349
+Onlinebackup No Internet Service,0.012365773440123712
+Streamingtv No Internet Service,0.012282478740225452
+Streamingmovies No Internet Service,0.012278877388418994
+Internetservice No,0.012267662622099686
+Techsupport No Internet Service,0.01226760635999023
+Onlinesecurity No Internet Service,0.012246986620844988
+Deviceprotection No Internet Service,0.012219047362253911
+Paymentmethod Bank Transfer (Automatic),0.00959087669650115
+Streamingtv No,0.009113814451562135
+Gender Female,0.009057373044487092
+Paymentmethod Credit Card (Automatic),0.008399894941359908
+Onlinesecurity Yes,0.008312648888487892
+Multiplelines Yes,0.008194871528916495
+Paperlessbilling Yes,0.007270076692886799
+Partner Yes,0.0072002217162662994
+Techsupport Yes,0.007161072405960461
+Partner No,0.006800074982305779
+Onlinebackup No,0.006237043167570356
+Seniorcitizen,0.005853992016046421
+Gender Male,0.005069355918733362
+Paymentmethod Mailed Check,0.004722571879555006
+Contract One Year,0.004353638269503148
+Deviceprotection Yes,0.002756912016999007
+Dependents No,0.002669837894397281
+Multiplelines No Phone Service,0.002143557036484952
+Phoneservice No,0.0021269819902736934
+Phoneservice Yes,0.0019257777114666823
+Deviceprotection No,0.001612992842165034
+Onlinebackup Yes,0.0013803886842453038
